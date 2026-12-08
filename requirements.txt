@@ -1,0 +1,3 @@
+# RotorTally has NO third-party runtime dependencies: it is standard library only.
+# The unit and smoke tests use unittest (standard library); pytest also collects them.
+# Nothing to install here - this file exists so `pip install -r requirements.txt` is a no-op.
